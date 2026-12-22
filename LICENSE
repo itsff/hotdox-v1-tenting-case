@@ -1,0 +1,19 @@
+HotDox V1 EZ-style case with printed tenting legs
+Copyright 2026 Filip Frącz
+
+This project has two licenses.
+
+1. Models, images and documentation: Creative Commons Attribution 4.0
+   International (CC BY 4.0). Full text: LICENSES/CC-BY-4.0.txt
+   Covers: print/, cad/, images/, geometry/, README.md, SOURCES.md, docs/.
+   You may print, sell, copy and change these. You must give credit to
+   Filip Frącz, link to the license, and say if you made changes.
+
+2. Source code and tools: MIT License. Full text: LICENSES/MIT.txt
+   Covers: src/, tools/, build.sh.
+
+Suggested credit line:
+  "HotDox V1 EZ-style case" by Filip Frącz, CC BY 4.0.
+
+HotDox and ErgoDox EZ are names of products from other companies. This
+project is independent and is not made or endorsed by them.
